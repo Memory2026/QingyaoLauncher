@@ -1,0 +1,13 @@
+#!/bin/bash
+# Qingyao.app 启动器：把工程目录定位到 bundle 上一级，交给 run.sh 处理依赖与启动。
+# 这样 Dock/启动台/访达双击都能用，菜单栏显示的也是 Qingyao 而不是 python3。
+BUNDLE="$(cd "$(dirname "$0")/../.." && pwd)"
+ROOT="$(cd "$BUNDLE/.." && pwd)"
+cd "$ROOT" || exit 1
+# 没装依赖时（第一次）在终端里跑安装+启动，用户能看到进度
+if [ ! -x "$ROOT/.venv/bin/python" ] || ! "$ROOT/.venv/bin/python" -c 'import PySide6' >/dev/null 2>&1; then
+    /usr/bin/osascript -e "tell application \"Terminal\" to do script \"cd '$ROOT' && ./run.sh\"" >/dev/null 2>&1 \
+        || /bin/bash "$ROOT/run.sh"
+    exit 0
+fi
+exec "$ROOT/.venv/bin/python" "$ROOT/main.py" "$@"

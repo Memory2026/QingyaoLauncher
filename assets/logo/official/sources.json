@@ -1,0 +1,31 @@
+{
+  "asset": "diamond_pickaxe.png",
+  "display_name": "Minecraft Diamond Pickaxe (官方钻石镐)",
+  "source_kind": "mojang_official_client_jar",
+  "license_owner": "Mojang Studios / Microsoft",
+  "license_note": "Minecraft assets are copyrighted by Mojang/Microsoft; used as a local launcher UI icon under Minecraft asset terms. Not claimed as original.",
+  "retrieved_at": "2026-12-23",
+  "version_manifest_url": "https://piston-meta.mojang.com/mc/game/version_manifest_v2.json",
+  "game_version": "26.4.1",
+  "version_json_url": "https://piston-meta.mojang.com/v1/packages/2e78ccd27d8b41f8450ba452a9d47689ee544578/26.4.1.json",
+  "client_jar_url": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar",
+  "client_jar_sha1": "c51ee711a01fe08367403248f57ab6be85b372ac",
+  "client_jar_size_bytes": 42629497,
+  "jar_entry_path": "assets/minecraft/textures/item/diamond_pickaxe.png",
+  "extracted_source_file": "assets/logo/official/diamond_pickaxe_16.png",
+  "extracted_source_sha256": "dfec8e1467b335133521a42c8fde0f124ba7b5c45c0a84fba789736df4f92325",
+  "source_dimensions": [16, 16],
+  "source_mode": "P (4-bit palette with tRNS transparency; byte-identical to the jar entry, extracted with unzip -p)",
+  "activity_files": [
+    "assets/logo/pickaxe.png",
+    "assets/logo/pickaxe_16.png",
+    "assets/logo/pickaxe_20.png",
+    "assets/logo/pickaxe_22.png",
+    "assets/logo/pickaxe_24.png",
+    "assets/logo/pickaxe_32.png",
+    "assets/logo/pickaxe_48.png",
+    "assets/logo/pickaxe_64.png"
+  ],
+  "generation": "NEAREST upscale from the untouched official 16x16 source; no recolor, redraw, stretch or emoji replacement.",
+  "fallback": "launcher/gui.py:_draw_pickaxe_photo is a non-official programmatic fallback used only when assets are missing."
+}

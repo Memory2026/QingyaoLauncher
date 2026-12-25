@@ -1,0 +1,822 @@
+{
+  "schema": "qingyao-r72-official-isometric-block-icons-v1",
+  "version_id": "26.4.1",
+  "client_jar_url": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar",
+  "client_jar_sha1": "c51ee711a01fe08367403248f57ab6be85b372ac",
+  "client_jar_sha256": "32a48281531d930e37901a7dda4bfa945f4ad92cbd3bd00308bfcc63a52809a1",
+  "client_jar_size": 42629497,
+  "rendering": {
+    "mode": "isometric_geometric_composite",
+    "source_pixel_scale": "NEAREST",
+    "master_size": 320,
+    "cube_source_size": 16,
+    "cube_scale": 8,
+    "padding": 32,
+    "sizes": [
+      64,
+      34,
+      36,
+      58
+    ],
+    "output_fit_method": "alpha_bbox_crop_center_fit",
+    "output_fit_padding": {
+      "64": 3,
+      "34": 1,
+      "36": 1,
+      "58": 2
+    },
+    "face_shading": {
+      "top": 1.0,
+      "left": 0.84,
+      "right": 0.68
+    },
+    "square_crop": "命令方块 front/side/back 为 16x64 动画条；静态图标取第 0 帧 16x16。",
+    "no_hand_drawn_material": true,
+    "official_ready_icon": "client.jar 未提供现成方块物品栏 PNG；使用官方 block 模型对应贴图几何拼接。"
+  },
+  "source_textures": {
+    "grass_top": {
+      "jar_entry": "assets/minecraft/textures/block/grass_block_top.png",
+      "source_url": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar",
+      "source_url_with_entry": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar::assets/minecraft/textures/block/grass_block_top.png",
+      "source_bytes": 298,
+      "source_sha1": "57447ae357bce2055bdf1023d91edeaa10310200",
+      "source_sha256": "52f44b64ce884a13dfe35e4b4da2e35898b790dd4d7a5ea536f1b0c0d56d29b4",
+      "source_dimensions": [
+        16,
+        16
+      ],
+      "source_mode": "RGBA"
+    },
+    "grass_side": {
+      "jar_entry": "assets/minecraft/textures/block/grass_block_side.png",
+      "source_url": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar",
+      "source_url_with_entry": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar::assets/minecraft/textures/block/grass_block_side.png",
+      "source_bytes": 329,
+      "source_sha1": "638224bfab84fb3fd672dc7e393e4094dff551f0",
+      "source_sha256": "76a677640eb91d6a9aed844bc66e329b1894f89e241a0071333b6678c0854580",
+      "source_dimensions": [
+        16,
+        16
+      ],
+      "source_mode": "RGBA"
+    },
+    "dirt": {
+      "jar_entry": "assets/minecraft/textures/block/dirt.png",
+      "source_url": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar",
+      "source_url_with_entry": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar::assets/minecraft/textures/block/dirt.png",
+      "source_bytes": 197,
+      "source_sha1": "a6364b91067e176052f598b2e1c3ca3835cb44fe",
+      "source_sha256": "67197d5371efc3ca1638217c38349665dbd5a977b47bfb20075c858dff87d510",
+      "source_dimensions": [
+        16,
+        16
+      ],
+      "source_mode": "RGBA"
+    },
+    "command_front": {
+      "jar_entry": "assets/minecraft/textures/block/command_block_front.png",
+      "source_url": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar",
+      "source_url_with_entry": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar::assets/minecraft/textures/block/command_block_front.png",
+      "source_bytes": 336,
+      "source_sha1": "310d5c5a4289f1798a2fe8a69e9426ae914c527a",
+      "source_sha256": "cb1594f5b62e212cea5dc0b703e527343c1a8607e4ada7a277342552c6bed299",
+      "source_dimensions": [
+        16,
+        64
+      ],
+      "source_mode": "RGBA"
+    },
+    "command_side": {
+      "jar_entry": "assets/minecraft/textures/block/command_block_side.png",
+      "source_url": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar",
+      "source_url_with_entry": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar::assets/minecraft/textures/block/command_block_side.png",
+      "source_bytes": 363,
+      "source_sha1": "3e53fcc88e596b9e2298c17141b19fce5d4f5ef0",
+      "source_sha256": "fb934bc12b090ecf0a61c932342e5d5d72c26cf85f0d15499ff899e22c24dc5f",
+      "source_dimensions": [
+        16,
+        64
+      ],
+      "source_mode": "RGBA"
+    },
+    "command_back": {
+      "jar_entry": "assets/minecraft/textures/block/command_block_back.png",
+      "source_url": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar",
+      "source_url_with_entry": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar::assets/minecraft/textures/block/command_block_back.png",
+      "source_bytes": 371,
+      "source_sha1": "dbd73ae470fb7c94268ea93328e3483452fc1547",
+      "source_sha256": "e738f92f408595bc6b62d1575db88e3c007f8fcdc96ebca23140867490457018",
+      "source_dimensions": [
+        16,
+        64
+      ],
+      "source_mode": "RGBA"
+    },
+    "cobblestone": {
+      "jar_entry": "assets/minecraft/textures/block/cobblestone.png",
+      "source_url": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar",
+      "source_url_with_entry": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar::assets/minecraft/textures/block/cobblestone.png",
+      "source_bytes": 200,
+      "source_sha1": "bf009cfed85345e275e2952c3c2686a70885e6b6",
+      "source_sha256": "bcda95fdf5afa91747657aa198fc0b69ebf44141de30a718075f74045e9a5def",
+      "source_dimensions": [
+        16,
+        16
+      ],
+      "source_mode": "RGBA"
+    },
+    "gold_block": {
+      "jar_entry": "assets/minecraft/textures/block/gold_block.png",
+      "source_url": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar",
+      "source_url_with_entry": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar::assets/minecraft/textures/block/gold_block.png",
+      "source_bytes": 199,
+      "source_sha1": "bd8e3fd52455ead0a582277805f167ee273ad3f1",
+      "source_sha256": "75d99ac8de448cfbf35a5688b773dac2c517ca696fe87459b63115af3794937b",
+      "source_dimensions": [
+        16,
+        16
+      ],
+      "source_mode": "RGBA"
+    },
+    "stone": {
+      "jar_entry": "assets/minecraft/textures/block/stone.png",
+      "source_url": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar",
+      "source_url_with_entry": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar::assets/minecraft/textures/block/stone.png",
+      "source_bytes": 151,
+      "source_sha1": "730b77cdb1fc6c08b870e32b5e69c78720db73ef",
+      "source_sha256": "b5e10adc72442bfb257ce7ba0b9bbe36475a0c8cdfec89b80dc9517203ff3e9f",
+      "source_dimensions": [
+        16,
+        16
+      ],
+      "source_mode": "RGBA"
+    }
+  },
+  "icons": {
+    "grass_block": {
+      "group": "release",
+      "jar_entry": "assets/minecraft/textures/block/grass_block_side.png",
+      "source_url": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar",
+      "source_url_with_entry": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar::assets/minecraft/textures/block/grass_block_side.png",
+      "source_bytes": 329,
+      "source_sha1": "638224bfab84fb3fd672dc7e393e4094dff551f0",
+      "source_sha256": "76a677640eb91d6a9aed844bc66e329b1894f89e241a0071333b6678c0854580",
+      "source_dimensions": [
+        16,
+        16
+      ],
+      "selected_frame": null,
+      "composite": {
+        "method": "geometric_isometric_face_composite",
+        "description": "基于官方顶面/正面/侧面贴图做等距几何拼接与面明暗遮罩；不是 Mojang 现成物品栏图标，也未重绘像素材质。",
+        "master_size": 320,
+        "cube_source_size": 16,
+        "cube_scale": 8,
+        "padding": 32,
+        "output_fit_method": "alpha_bbox_crop_center_fit",
+        "output_fit_padding": {
+          "64": 3,
+          "34": 1,
+          "36": 1,
+          "58": 2
+        },
+        "face_shading": {
+          "top": 1.0,
+          "left": 0.84,
+          "right": 0.68
+        },
+        "source_faces": {
+          "top": {
+            "source_key": "grass_top",
+            "jar_entry": "assets/minecraft/textures/block/grass_block_top.png",
+            "source_sha256": "52f44b64ce884a13dfe35e4b4da2e35898b790dd4d7a5ea536f1b0c0d56d29b4",
+            "source_dimensions": [
+              16,
+              16
+            ],
+            "shading_factor": 1.0,
+            "tint": {
+              "method": "sample_official_grass_side_top_rows_and_multiply_gray_top",
+              "tint_source": "grass_block_side.png top-row average",
+              "tint_rgb": [
+                113,
+                174,
+                70
+              ],
+              "note": "仅从官方 grass_block_side.png 采样草皮色并乘到官方灰度顶面，不手绘材质。"
+            }
+          },
+          "left": {
+            "source_key": "grass_side",
+            "jar_entry": "assets/minecraft/textures/block/grass_block_side.png",
+            "source_sha256": "76a677640eb91d6a9aed844bc66e329b1894f89e241a0071333b6678c0854580",
+            "source_dimensions": [
+              16,
+              16
+            ],
+            "shading_factor": 0.84
+          },
+          "right": {
+            "source_key": "grass_side",
+            "jar_entry": "assets/minecraft/textures/block/grass_block_side.png",
+            "source_sha256": "76a677640eb91d6a9aed844bc66e329b1894f89e241a0071333b6678c0854580",
+            "source_dimensions": [
+              16,
+              16
+            ],
+            "shading_factor": 0.68
+          }
+        }
+      },
+      "packaged_files": {
+        "grass_block.png": {
+          "path": "assets/logo/grass_block.png",
+          "bytes": 7476,
+          "sha256": "edbd98879018e73f9e23c0445225a59a2d38ddb48e842937757f0f526a184613",
+          "dimensions": [
+            64,
+            64
+          ],
+          "mode": "RGBA",
+          "fit_padding": 3,
+          "subject_size": [
+            58,
+            58
+          ]
+        },
+        "grass_block_34.png": {
+          "path": "assets/logo/grass_block_34.png",
+          "bytes": 2690,
+          "sha256": "170a0632c1939b1b7ecfc6e18850df90352e77eabc05e1c6cae2ea24b35cca5d",
+          "dimensions": [
+            34,
+            34
+          ],
+          "mode": "RGBA",
+          "fit_padding": 1,
+          "subject_size": [
+            32,
+            32
+          ]
+        },
+        "grass_block_36.png": {
+          "path": "assets/logo/grass_block_36.png",
+          "bytes": 2976,
+          "sha256": "126ca57d6e08115d02aa05ff9004ae00e4da448d7a181a497ba849e81cd801a9",
+          "dimensions": [
+            36,
+            36
+          ],
+          "mode": "RGBA",
+          "fit_padding": 1,
+          "subject_size": [
+            34,
+            34
+          ]
+        },
+        "grass_block_58.png": {
+          "path": "assets/logo/grass_block_58.png",
+          "bytes": 6600,
+          "sha256": "2b7f30773581a8f22a4d50394bbdfbb9ff026f4b9e0cec06e5874af4386092be",
+          "dimensions": [
+            58,
+            58
+          ],
+          "mode": "RGBA",
+          "fit_padding": 2,
+          "subject_size": [
+            54,
+            54
+          ]
+        }
+      }
+    },
+    "command_block": {
+      "group": "snapshot",
+      "jar_entry": "assets/minecraft/textures/block/command_block_front.png",
+      "source_url": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar",
+      "source_url_with_entry": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar::assets/minecraft/textures/block/command_block_front.png",
+      "source_bytes": 336,
+      "source_sha1": "310d5c5a4289f1798a2fe8a69e9426ae914c527a",
+      "source_sha256": "cb1594f5b62e212cea5dc0b703e527343c1a8607e4ada7a277342552c6bed299",
+      "source_dimensions": [
+        16,
+        64
+      ],
+      "selected_frame": {
+        "frame_index": 0,
+        "frame_box": [
+          0,
+          0,
+          16,
+          16
+        ],
+        "frame_png_sha256": "f02dd367f826f4404c12343c67cee8030ec6ff2311d6f9e6fbec9cbbd47ce0bb",
+        "frame_dimensions": [
+          16,
+          16
+        ]
+      },
+      "composite": {
+        "method": "geometric_isometric_face_composite",
+        "description": "基于官方顶面/正面/侧面贴图做等距几何拼接与面明暗遮罩；不是 Mojang 现成物品栏图标，也未重绘像素材质。",
+        "master_size": 320,
+        "cube_source_size": 16,
+        "cube_scale": 8,
+        "padding": 32,
+        "output_fit_method": "alpha_bbox_crop_center_fit",
+        "output_fit_padding": {
+          "64": 3,
+          "34": 1,
+          "36": 1,
+          "58": 2
+        },
+        "face_shading": {
+          "top": 1.0,
+          "left": 0.84,
+          "right": 0.68
+        },
+        "source_faces": {
+          "top": {
+            "source_key": "command_side",
+            "jar_entry": "assets/minecraft/textures/block/command_block_side.png",
+            "source_sha256": "fb934bc12b090ecf0a61c932342e5d5d72c26cf85f0d15499ff899e22c24dc5f",
+            "source_dimensions": [
+              16,
+              64
+            ],
+            "shading_factor": 1.0
+          },
+          "left": {
+            "source_key": "command_side",
+            "jar_entry": "assets/minecraft/textures/block/command_block_side.png",
+            "source_sha256": "fb934bc12b090ecf0a61c932342e5d5d72c26cf85f0d15499ff899e22c24dc5f",
+            "source_dimensions": [
+              16,
+              64
+            ],
+            "shading_factor": 0.84
+          },
+          "right": {
+            "source_key": "command_front",
+            "jar_entry": "assets/minecraft/textures/block/command_block_front.png",
+            "source_sha256": "cb1594f5b62e212cea5dc0b703e527343c1a8607e4ada7a277342552c6bed299",
+            "source_dimensions": [
+              16,
+              64
+            ],
+            "shading_factor": 0.68
+          }
+        }
+      },
+      "packaged_files": {
+        "command_block.png": {
+          "path": "assets/logo/command_block.png",
+          "bytes": 8367,
+          "sha256": "44901a3b2eba5914f5d3dee5456cdda3f838e83f5546a92a4716010dbf65947b",
+          "dimensions": [
+            64,
+            64
+          ],
+          "mode": "RGBA",
+          "fit_padding": 3,
+          "subject_size": [
+            58,
+            58
+          ]
+        },
+        "command_block_34.png": {
+          "path": "assets/logo/command_block_34.png",
+          "bytes": 2939,
+          "sha256": "02d5c78a6e92b08a1baa4f5f4deada42270b11baa460628d1d81a5681a2e342a",
+          "dimensions": [
+            34,
+            34
+          ],
+          "mode": "RGBA",
+          "fit_padding": 1,
+          "subject_size": [
+            32,
+            32
+          ]
+        },
+        "command_block_36.png": {
+          "path": "assets/logo/command_block_36.png",
+          "bytes": 3308,
+          "sha256": "1b961370102c790a2d2c01a423e64d6309c0f24e37b2e27c07f810e09d9c444a",
+          "dimensions": [
+            36,
+            36
+          ],
+          "mode": "RGBA",
+          "fit_padding": 1,
+          "subject_size": [
+            34,
+            34
+          ]
+        },
+        "command_block_58.png": {
+          "path": "assets/logo/command_block_58.png",
+          "bytes": 7401,
+          "sha256": "7479bc91b0a677aa7af1b30fc420491e86abe745b6afcbc8b63090ff57bc7c21",
+          "dimensions": [
+            58,
+            58
+          ],
+          "mode": "RGBA",
+          "fit_padding": 2,
+          "subject_size": [
+            54,
+            54
+          ]
+        }
+      }
+    },
+    "cobblestone": {
+      "group": "old",
+      "jar_entry": "assets/minecraft/textures/block/cobblestone.png",
+      "source_url": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar",
+      "source_url_with_entry": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar::assets/minecraft/textures/block/cobblestone.png",
+      "source_bytes": 200,
+      "source_sha1": "bf009cfed85345e275e2952c3c2686a70885e6b6",
+      "source_sha256": "bcda95fdf5afa91747657aa198fc0b69ebf44141de30a718075f74045e9a5def",
+      "source_dimensions": [
+        16,
+        16
+      ],
+      "selected_frame": null,
+      "composite": {
+        "method": "geometric_isometric_face_composite",
+        "description": "基于官方顶面/正面/侧面贴图做等距几何拼接与面明暗遮罩；不是 Mojang 现成物品栏图标，也未重绘像素材质。",
+        "master_size": 320,
+        "cube_source_size": 16,
+        "cube_scale": 8,
+        "padding": 32,
+        "output_fit_method": "alpha_bbox_crop_center_fit",
+        "output_fit_padding": {
+          "64": 3,
+          "34": 1,
+          "36": 1,
+          "58": 2
+        },
+        "face_shading": {
+          "top": 1.0,
+          "left": 0.84,
+          "right": 0.68
+        },
+        "source_faces": {
+          "top": {
+            "source_key": "cobblestone",
+            "jar_entry": "assets/minecraft/textures/block/cobblestone.png",
+            "source_sha256": "bcda95fdf5afa91747657aa198fc0b69ebf44141de30a718075f74045e9a5def",
+            "source_dimensions": [
+              16,
+              16
+            ],
+            "shading_factor": 1.0
+          },
+          "left": {
+            "source_key": "cobblestone",
+            "jar_entry": "assets/minecraft/textures/block/cobblestone.png",
+            "source_sha256": "bcda95fdf5afa91747657aa198fc0b69ebf44141de30a718075f74045e9a5def",
+            "source_dimensions": [
+              16,
+              16
+            ],
+            "shading_factor": 0.84
+          },
+          "right": {
+            "source_key": "cobblestone",
+            "jar_entry": "assets/minecraft/textures/block/cobblestone.png",
+            "source_sha256": "bcda95fdf5afa91747657aa198fc0b69ebf44141de30a718075f74045e9a5def",
+            "source_dimensions": [
+              16,
+              16
+            ],
+            "shading_factor": 0.68
+          }
+        }
+      },
+      "packaged_files": {
+        "cobblestone.png": {
+          "path": "assets/logo/cobblestone.png",
+          "bytes": 7681,
+          "sha256": "db5a2ffd04cd6a5d23a8acfe502d827c760b0221d4dbd1dca3bc4520115dfb9d",
+          "dimensions": [
+            64,
+            64
+          ],
+          "mode": "RGBA",
+          "fit_padding": 3,
+          "subject_size": [
+            58,
+            58
+          ]
+        },
+        "cobblestone_34.png": {
+          "path": "assets/logo/cobblestone_34.png",
+          "bytes": 2793,
+          "sha256": "54f9540861b9ab167f96669d9a11d493c4a60702b46d732d465b4d57f4bc1a51",
+          "dimensions": [
+            34,
+            34
+          ],
+          "mode": "RGBA",
+          "fit_padding": 1,
+          "subject_size": [
+            32,
+            32
+          ]
+        },
+        "cobblestone_36.png": {
+          "path": "assets/logo/cobblestone_36.png",
+          "bytes": 3161,
+          "sha256": "ad943dfed69ba47b77a436ccf12e55cc05c6ba507cbce16d4bda6d8be3f0c2a7",
+          "dimensions": [
+            36,
+            36
+          ],
+          "mode": "RGBA",
+          "fit_padding": 1,
+          "subject_size": [
+            34,
+            34
+          ]
+        },
+        "cobblestone_58.png": {
+          "path": "assets/logo/cobblestone_58.png",
+          "bytes": 6808,
+          "sha256": "8b640b39e8e235c7960676a63ffc23b1852de57db45b7e84238b00617d282d2f",
+          "dimensions": [
+            58,
+            58
+          ],
+          "mode": "RGBA",
+          "fit_padding": 2,
+          "subject_size": [
+            54,
+            54
+          ]
+        }
+      }
+    },
+    "gold_block": {
+      "group": "april_fools",
+      "jar_entry": "assets/minecraft/textures/block/gold_block.png",
+      "source_url": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar",
+      "source_url_with_entry": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar::assets/minecraft/textures/block/gold_block.png",
+      "source_bytes": 199,
+      "source_sha1": "bd8e3fd52455ead0a582277805f167ee273ad3f1",
+      "source_sha256": "75d99ac8de448cfbf35a5688b773dac2c517ca696fe87459b63115af3794937b",
+      "source_dimensions": [
+        16,
+        16
+      ],
+      "selected_frame": null,
+      "composite": {
+        "method": "geometric_isometric_face_composite",
+        "description": "基于官方顶面/正面/侧面贴图做等距几何拼接与面明暗遮罩；不是 Mojang 现成物品栏图标，也未重绘像素材质。",
+        "master_size": 320,
+        "cube_source_size": 16,
+        "cube_scale": 8,
+        "padding": 32,
+        "output_fit_method": "alpha_bbox_crop_center_fit",
+        "output_fit_padding": {
+          "64": 3,
+          "34": 1,
+          "36": 1,
+          "58": 2
+        },
+        "face_shading": {
+          "top": 1.0,
+          "left": 0.84,
+          "right": 0.68
+        },
+        "source_faces": {
+          "top": {
+            "source_key": "gold_block",
+            "jar_entry": "assets/minecraft/textures/block/gold_block.png",
+            "source_sha256": "75d99ac8de448cfbf35a5688b773dac2c517ca696fe87459b63115af3794937b",
+            "source_dimensions": [
+              16,
+              16
+            ],
+            "shading_factor": 1.0
+          },
+          "left": {
+            "source_key": "gold_block",
+            "jar_entry": "assets/minecraft/textures/block/gold_block.png",
+            "source_sha256": "75d99ac8de448cfbf35a5688b773dac2c517ca696fe87459b63115af3794937b",
+            "source_dimensions": [
+              16,
+              16
+            ],
+            "shading_factor": 0.84
+          },
+          "right": {
+            "source_key": "gold_block",
+            "jar_entry": "assets/minecraft/textures/block/gold_block.png",
+            "source_sha256": "75d99ac8de448cfbf35a5688b773dac2c517ca696fe87459b63115af3794937b",
+            "source_dimensions": [
+              16,
+              16
+            ],
+            "shading_factor": 0.68
+          }
+        }
+      },
+      "packaged_files": {
+        "gold_block.png": {
+          "path": "assets/logo/gold_block.png",
+          "bytes": 6607,
+          "sha256": "438b797e47a72cb4d81243b8f66512c34e1d37b9132ee97dc053a3963b5c84bd",
+          "dimensions": [
+            64,
+            64
+          ],
+          "mode": "RGBA",
+          "fit_padding": 3,
+          "subject_size": [
+            58,
+            58
+          ]
+        },
+        "gold_block_34.png": {
+          "path": "assets/logo/gold_block_34.png",
+          "bytes": 2487,
+          "sha256": "11f844f3800badfaef8c79ef575c4d41d3e7374442e6f8719b262b018d0e796e",
+          "dimensions": [
+            34,
+            34
+          ],
+          "mode": "RGBA",
+          "fit_padding": 1,
+          "subject_size": [
+            32,
+            32
+          ]
+        },
+        "gold_block_36.png": {
+          "path": "assets/logo/gold_block_36.png",
+          "bytes": 2782,
+          "sha256": "3cd85c93844e01309f3a2a4194dab27c9844440c576f390dc37ac29cb99195f9",
+          "dimensions": [
+            36,
+            36
+          ],
+          "mode": "RGBA",
+          "fit_padding": 1,
+          "subject_size": [
+            34,
+            34
+          ]
+        },
+        "gold_block_58.png": {
+          "path": "assets/logo/gold_block_58.png",
+          "bytes": 5874,
+          "sha256": "fcbee1a30c36571e93f13be350cf976a7a258f438510e0db7d106febe30ef2e9",
+          "dimensions": [
+            58,
+            58
+          ],
+          "mode": "RGBA",
+          "fit_padding": 2,
+          "subject_size": [
+            54,
+            54
+          ]
+        }
+      }
+    },
+    "stone_block": {
+      "group": "other",
+      "jar_entry": "assets/minecraft/textures/block/stone.png",
+      "source_url": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar",
+      "source_url_with_entry": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar::assets/minecraft/textures/block/stone.png",
+      "source_bytes": 151,
+      "source_sha1": "730b77cdb1fc6c08b870e32b5e69c78720db73ef",
+      "source_sha256": "b5e10adc72442bfb257ce7ba0b9bbe36475a0c8cdfec89b80dc9517203ff3e9f",
+      "source_dimensions": [
+        16,
+        16
+      ],
+      "selected_frame": null,
+      "composite": {
+        "method": "geometric_isometric_face_composite",
+        "description": "基于官方顶面/正面/侧面贴图做等距几何拼接与面明暗遮罩；不是 Mojang 现成物品栏图标，也未重绘像素材质。",
+        "master_size": 320,
+        "cube_source_size": 16,
+        "cube_scale": 8,
+        "padding": 32,
+        "output_fit_method": "alpha_bbox_crop_center_fit",
+        "output_fit_padding": {
+          "64": 3,
+          "34": 1,
+          "36": 1,
+          "58": 2
+        },
+        "face_shading": {
+          "top": 1.0,
+          "left": 0.84,
+          "right": 0.68
+        },
+        "source_faces": {
+          "top": {
+            "source_key": "stone",
+            "jar_entry": "assets/minecraft/textures/block/stone.png",
+            "source_sha256": "b5e10adc72442bfb257ce7ba0b9bbe36475a0c8cdfec89b80dc9517203ff3e9f",
+            "source_dimensions": [
+              16,
+              16
+            ],
+            "shading_factor": 1.0
+          },
+          "left": {
+            "source_key": "stone",
+            "jar_entry": "assets/minecraft/textures/block/stone.png",
+            "source_sha256": "b5e10adc72442bfb257ce7ba0b9bbe36475a0c8cdfec89b80dc9517203ff3e9f",
+            "source_dimensions": [
+              16,
+              16
+            ],
+            "shading_factor": 0.84
+          },
+          "right": {
+            "source_key": "stone",
+            "jar_entry": "assets/minecraft/textures/block/stone.png",
+            "source_sha256": "b5e10adc72442bfb257ce7ba0b9bbe36475a0c8cdfec89b80dc9517203ff3e9f",
+            "source_dimensions": [
+              16,
+              16
+            ],
+            "shading_factor": 0.68
+          }
+        }
+      },
+      "packaged_files": {
+        "stone_block.png": {
+          "path": "assets/logo/stone_block.png",
+          "bytes": 5328,
+          "sha256": "57f70728865fcc2d29a48d00fd7d9d436578134d49d23720ab2aaf4dfe9bb5fa",
+          "dimensions": [
+            64,
+            64
+          ],
+          "mode": "RGBA",
+          "fit_padding": 3,
+          "subject_size": [
+            58,
+            58
+          ]
+        },
+        "stone_block_34.png": {
+          "path": "assets/logo/stone_block_34.png",
+          "bytes": 2307,
+          "sha256": "526ea60babb4aed9342138d816e363af769f09d5d290ee2c7305b4aa61ed5c0c",
+          "dimensions": [
+            34,
+            34
+          ],
+          "mode": "RGBA",
+          "fit_padding": 1,
+          "subject_size": [
+            32,
+            32
+          ]
+        },
+        "stone_block_36.png": {
+          "path": "assets/logo/stone_block_36.png",
+          "bytes": 2554,
+          "sha256": "10d53a4af9afb9defbaedf882985003e2b206ec1d58ab10d88088dd513fbccac",
+          "dimensions": [
+            36,
+            36
+          ],
+          "mode": "RGBA",
+          "fit_padding": 1,
+          "subject_size": [
+            34,
+            34
+          ]
+        },
+        "stone_block_58.png": {
+          "path": "assets/logo/stone_block_58.png",
+          "bytes": 4824,
+          "sha256": "f491108865d969adb6af654055a8a935775cc4a2ec7947e8be586959048ca1d6",
+          "dimensions": [
+            58,
+            58
+          ],
+          "mode": "RGBA",
+          "fit_padding": 2,
+          "subject_size": [
+            54,
+            54
+          ]
+        }
+      }
+    }
+  },
+  "source_note": "官方贴图从 26.4.1 client.jar 提取；client.jar SHA-1 已与版本 JSON 校验一致。r7.2 在 r7.1 平面官方贴图基础上，仅做等距几何拼接、面明暗遮罩和方形缩放；输出为基于官方材质的几何合成图，不是 Mojang 现成立体物品图标。"
+}

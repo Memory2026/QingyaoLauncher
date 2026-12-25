@@ -1,0 +1,52 @@
+{
+ "tracks": [
+  {
+   "name": "竹影晨雾",
+   "artist": "青瑶内置",
+   "file": "竹影晨雾 - 青瑶内置.mp3",
+   "seconds": 33
+  },
+  {
+   "name": "旧章方块",
+   "artist": "青瑶内置",
+   "file": "旧章方块 - 青瑶内置.mp3",
+   "seconds": 18
+  },
+  {
+   "name": "夜云长",
+   "artist": "青瑶内置",
+   "file": "夜云长 - 青瑶内置.mp3",
+   "seconds": 33
+  },
+  {
+   "name": "世间霜",
+   "artist": "青瑶内置",
+   "file": "世间霜 - 青瑶内置.mp3",
+   "seconds": 27
+  },
+  {
+   "name": "山脊晚风",
+   "artist": "青瑶内置",
+   "file": "山脊晚风 - 青瑶内置.mp3",
+   "seconds": 31
+  },
+  {
+   "name": "星河渡口",
+   "artist": "青瑶内置",
+   "file": "星河渡口 - 青瑶内置.mp3",
+   "seconds": 33
+  },
+  {
+   "name": "铁轨与稻香",
+   "artist": "青瑶内置",
+   "file": "铁轨与稻香 - 青瑶内置.mp3",
+   "seconds": 17
+  },
+  {
+   "name": "松间雪",
+   "artist": "青瑶内置",
+   "file": "松间雪 - 青瑶内置.mp3",
+   "seconds": 33
+  }
+ ]
+}

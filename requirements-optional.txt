@@ -1,0 +1,8 @@
+# 可选增强依赖：run.bat 与「安装可选依赖.bat」会自动安装本文件。
+# 不安装也能启动核心功能；安装并重新打开启动器后启用对应增强。
+Pillow>=10.0
+tkinterdnd2>=0.4.0
+
+# Windows Python 3.14 + Tk 9 可优先使用 PyPI 当前提供的 wheel。
+# 若自动安装失败，可手动执行：
+#   python -m pip install Pillow tkinterdnd2

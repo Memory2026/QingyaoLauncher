@@ -1,0 +1,101 @@
+{
+  "active_instance_id": "default",
+  "instances": [
+    {
+      "id": "default",
+      "name": "默认实例",
+      "game_directory": ""
+    }
+  ],
+  "auth": {
+    "mode": "offline",
+    "active_account_id": "offline-default",
+    "offline_username": "",
+    "offline_uuid": "",
+    "accounts": [
+      {
+        "id": "offline-default",
+        "mode": "offline",
+        "name": "",
+        "uuid": "",
+        "skin_url": "",
+        "model": "classic",
+        "cape_url": ""
+      }
+    ],
+    "external": {
+      "server_url": "https://littleskin.cn/api/yggdrasil",
+      "username": "",
+      "agent_jar": "authlib-injector.jar",
+      "profile_uuid": "",
+      "access_token": "",
+      "client_token": "",
+      "expires_at": "",
+      "user_properties": "{}",
+      "note": "外置 Yggdrasil 登录：密码不落盘；令牌建议后续改用 keyring/DPAPI 加密存储"
+    },
+    "microsoft": {
+      "client_id": "",
+      "redirect_uri": "http://localhost",
+      "access_token": "",
+      "refresh_token": "",
+      "profile_uuid": "",
+      "username": "",
+      "expires_at": "",
+      "note": "微软授权码+PKCE 流程：需用户自行填写 Azure 应用 client_id；令牌建议后续改用 keyring/DPAPI 加密存储"
+    }
+  },
+  "java": {
+    "executable_path": ""
+  },
+  "version": {
+    "selected": "",
+    "source": "official",
+    "type_filter": "release"
+  },
+  "launch": {
+    "memory_mb": 2048,
+    "jvm_arguments": [],
+    "auto_close_after_launch": false,
+    "kill_on_close": false,
+    "auto_chinese_language": true
+  },
+  "download": {
+    "modrinth_base": "https://api.modrinth.com",
+    "request_timeout": 25,
+    "install_game_dir": "",
+    "version_folders": []
+  },
+  "mod_updates": {
+    "auto_mod_update": false,
+    "auto_mod_update_mode": "check_only",
+    "check_on_page_open": true,
+    "check_before_launch": false,
+    "backup_before_update": true,
+    "backup_dirname": "backup"
+  },
+  "ui": {
+    "theme": "墨蓝草绿（默认）",
+    "window_width": 1180,
+    "window_height": 720,
+    "window_alpha": 100,
+    "background_preset": "bamboo_mist",
+    "ui18_bg_migrated": true,
+    "background_image": "",
+    "background_mode": "cover",
+    "background_overlay": 0,
+    "background_opacity": 100,
+    "background_scale": 100,
+    "background_offset_x": 0,
+    "background_offset_y": 0,
+    "background_blur": 0,
+    "background_saturation": 100,
+    "performance_mode": false
+  },
+  "music": {
+    "enabled": false,
+    "files": [],
+    "volume": 40,
+    "mode": "list_loop"
+  }
+}

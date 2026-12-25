@@ -1,0 +1,72 @@
+MC 离线启动器 UI16 设备码协议修复包
+日期：2026-12-22
+包名：mc-offline-launcher-pc-ui16-ms-device-code-20261222.zip
+
+一、本次只改了什么
+1. 微软登录主流程严格按微软官方设备授权流实现：
+   - 设备授权请求：POST https://login.microsoftonline.com/common/oauth2/v2.0/devicecode
+   - 表单字段：client_id、scope；scope 为 XboxLive.signin offline_access openid profile。
+   - 成功后显示微软返回的 user_code 和 verification_uri，自动复制 user_code，并打开 verification_uri。
+   - 轮询令牌：POST https://login.microsoftonline.com/common/oauth2/v2.0/token
+   - 轮询表单：grant_type=urn:ietf:params:oauth:grant-type:device_code、client_id、device_code。
+   - 官方当前不保证返回 verification_uri_complete，因此不依赖它自动带码；用户需在网页手动粘贴 user_code。
+   - https://www.microsoft.com/link 只作为“其他设备打开”的提示入口，不是协议端点；实际浏览器打开地址以设备码响应的 verification_uri 为准。
+
+2. 轮询错误处理按官方协议收敛：
+   - authorization_pending：至少等待 interval 秒后继续轮询。
+   - slow_down：按要求增大等待间隔后继续。
+   - authorization_declined：停止轮询，回到未登录状态并提示已拒绝授权。
+   - bad_verification_code：停止轮询，提示刷新验证码。
+   - expired_token：停止轮询，提示验证码过期。
+   - 取消登录会递增轮询代次、置位旧取消事件并关闭弹窗；刷新验证码会让旧轮询失效，避免多个轮询同时运行。
+
+3. 成功拿到微软令牌后不直接宣称 MC 登录成功：
+   - 继续复用 mclib 8.0 的 Xbox Live / XSTS / Minecraft 交换、profile 获取和账户保存链路。
+   - 成功后自动关闭弹窗、保存账户、刷新首页账户区和顶部状态。
+
+4. 弹窗交互按最新收敛口径：
+   - 标题为“登录 Minecraft”，主按钮为“确认并打开登录页”。
+   - 主弹窗只保留官方设备码流程必需的 client_id 输入框、大字号验证码、已自动复制提示、登录网址、复制验证码/复制网址/重新打开网页/刷新验证码/取消登录。
+   - 不额外展示 tenant 输入框；tenant 固定使用官方默认 common。
+   - 设备码弹窗内不再并列展示 redirect_uri、授权码/本地回调备用入口或高级折叠区。旧授权码 + PKCE 模块仍保留在代码和设置页中，但不作为本次设备码弹窗的并列主入口。
+   - 启动器不内置他人 Azure 凭据；client_id 为空或不是 UUID 格式时不会发起假设备码请求。
+
+5. UI15 安装顺序修正保持不变：
+   - 版本条目点“安装” → 加载器选择窗口（原版/Fabric/Forge/NeoForge/Quilt）
+   - → 点加载器“安装” → 目录确认窗口
+   - → 目录有效后点“开始下载/确认安装” → 真正开始下载。
+   - 目录选择、自动创建、可写检查、剩余空间和持久化继续复用 UI14 逻辑；换目录只影响本次及后续新安装，不迁移旧实例。
+
+二、Windows 解压运行步骤
+1. 解压 zip 到非中文、非系统保护目录，例如 D:\MCLauncher\ui16。
+2. 双击 run.bat；首次运行会准备 Python 环境并安装核心依赖。
+3. 若 Pillow/tkinterdnd2 自动安装失败，双击“安装可选依赖.bat”。
+4. 双击“自检.bat”确认必需依赖；Pillow/tkinterdnd2 缺失只影响背景图/拖拽等增强功能，不应阻止启动。
+5. 启动后验证：
+   - 版本页点“安装”，仍先出现加载器选择，再出现目录确认。
+   - 首页点“登录微软账号”，弹窗初始不自动请求；填写你自己的 Azure 应用 client_id 后点“确认并打开登录页”。
+   - 浏览器打开微软 verification_uri，输入弹窗中的 user_code；授权成功后窗口自动关闭并保存微软账户。
+
+三、云端已验证（Linux 无头/mock，不等于 Windows 实机）
+- Python compileall 编译检查通过。
+- UI16 设备码协议 mock：30 项断言通过。
+- UI16 设备码 GUI mock：47 项断言通过。
+- UI15 微软弹窗回归：37 项断言通过。
+- UI15 安装流程回归：30 项断言通过。
+- UI14 综合回归：54 项断言通过，0 failures。
+- 已生成 UI16 截图：安装加载器选择页、安装目录确认页、设备码初始确认页、等待授权态、错误状态。
+
+四、Windows 实机仍需验证
+- 真实微软设备码授权、浏览器自动打开、剪贴板复制、token 轮询和取消/刷新代次隔离。
+- 微软 access_token 到 Xbox Live/XSTS/Minecraft profile 的真实交换、账户保存和首页刷新。
+- 真实 Azure 应用 client_id 的同意权限、租户/scope 表现；云端不能内置或替用户填写凭据。
+- 真实 C/D/E/F 盘或自定义目录的可写权限、剩余空间、自动创建、路径持久化和换目录不迁移旧实例。
+- 真实 Minecraft 版本/加载器下载、进度、失败重试、半截文件处理和最终安装路径。
+- Windows DPI/显示驱动下的弹窗尺寸与按钮布局、背景音乐、Pillow/tkinterdnd2 自动安装。
+
+五、协议来源
+- Microsoft Learn《OAuth 2.0 设备授权授予》：https://learn.microsoft.com/zh-cn/entra/identity-platform/v2-oauth2-device-code
+- 官方文档确认设备授权请求、token 轮询、user_code/verification_uri/expires_in/interval/message 字段，以及 authorization_pending、authorization_declined、bad_verification_code、expired_token 等错误处理。
+
+六、本包未混入的后续功能
+下载中心队列/速度/暂停取消、版本实例管理、启动前检查与崩溃日志、设置页大重构、Mod/资源管理、备份迁移、自更新、外置登录真实联调，均按已确认优先级留到后续分区。

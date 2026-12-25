@@ -1,0 +1,11 @@
+minecraft-launcher-lib>=8.0,<9
+requests>=2.31.0
+
+# 可选增强依赖不放在核心 requirements.txt 中强制安装，避免离线/权限问题阻断启动器。
+# run.bat 会在核心依赖安装后自动尝试安装 requirements-optional.txt；
+# 也可以双击「安装可选依赖.bat」，或手动执行：
+#   python -m pip install -r requirements-optional.txt
+#
+# 可选包名（实际安装逻辑见 requirements-optional.txt）：
+# Pillow>=10.0        # 个性化背景 JPG/JPEG/WEBP/BMP 解码、缩放与遮罩；缺失时仅 PNG/GIF 原生兜底
+# tkinterdnd2>=0.4.0  # 整合包导入区系统文件拖拽；缺失时仍可点击选择或选择文件夹
